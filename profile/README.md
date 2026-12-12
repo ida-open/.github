@@ -14,15 +14,17 @@ An independent open-source initiative developing embeddable frameworks for ident
 
 ## Projects
 
-| Repository                                                         | Focus                                                     |
-| ------------------------------------------------------------------ | --------------------------------------------------------- |
-| [open-iam](https://github.com/ida-open/open-iam)                   | Core IAM/IGA framework and Business Logic Framework (BLF) |
-| [open-iam-personio](https://github.com/ida-open/open-iam-personio) | Personio identity source adapter                          |
-| [open-iam-hrworks](https://github.com/ida-open/open-iam-hrworks)   | HR WORKS identity source adapter                          |
-| [open-iam-loga](https://github.com/ida-open/open-iam-loga)         | P&I LOGA identity source adapter                          |
-| [open-iam-frappehr](https://github.com/ida-open/open-iam-frappehr) | Frappe HR identity source adapter                         |
-| [open-iam-sage-hr](https://github.com/ida-open/open-iam-sage-hr)   | Sage HR identity source adapter                           |
-| [open-iam-freeipa](https://github.com/ida-open/open-iam-freeipa)   | FreeIPA provisioning target adapter                       |
+| Repository                                                               | Focus                                                               |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------- |
+| [open-iam](https://github.com/ida-open/open-iam)                         | Core IAM/IGA framework and Business Logic Framework (BLF)           |
+| [open-net](https://github.com/ida-open/open-net)                         | Network access governance framework (requirements phase)            |
+| [open-iam-rule-editor](https://github.com/ida-open/open-iam-rule-editor) | Web-based editor for Open IAM rule packages, processes and policies |
+| [open-iam-personio](https://github.com/ida-open/open-iam-personio)       | Personio identity source adapter                                    |
+| [open-iam-hrworks](https://github.com/ida-open/open-iam-hrworks)         | HR WORKS identity source adapter                                    |
+| [open-iam-loga](https://github.com/ida-open/open-iam-loga)               | P&I LOGA identity source adapter                                    |
+| [open-iam-frappehr](https://github.com/ida-open/open-iam-frappehr)       | Frappe HR identity source adapter                                   |
+| [open-iam-sage-hr](https://github.com/ida-open/open-iam-sage-hr)         | Sage HR identity source adapter                                     |
+| [open-iam-freeipa](https://github.com/ida-open/open-iam-freeipa)         | FreeIPA provisioning target adapter                                 |
 
 ## Project status
 
