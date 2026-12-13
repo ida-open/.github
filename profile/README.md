@@ -7,6 +7,7 @@ An independent open-source initiative developing embeddable frameworks for ident
 ## Our approach
 
 - Modular, extensible architecture with clear boundaries.
+- Designed as part of a zero-trust architecture: least privilege, explicit authorization and time-limited privileged access. Enforcement remains with the connected target systems.
 - Declarative business logic and typed domain models.
 - Integration through ports and adapters.
 - Embeddable JVM libraries without a mandatory server runtime.
