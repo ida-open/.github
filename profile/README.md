@@ -27,10 +27,16 @@ An independent open-source initiative developing embeddable frameworks for ident
 | [open-iam-frappehr](https://github.com/ida-open/open-iam-frappehr)       | Frappe HR identity source adapter                                   |
 | [open-iam-sage-hr](https://github.com/ida-open/open-iam-sage-hr)         | Sage HR identity source adapter                                     |
 | [open-iam-freeipa](https://github.com/ida-open/open-iam-freeipa)         | FreeIPA provisioning target adapter                                 |
+| [ida-compliance](https://github.com/ida-open/ida-compliance)             | EU cybersecurity gap analysis, Zero Trust documentation and evidence tracking |
 
 ## Project status
 
-The projects are in early development and specification stages. Interfaces and architecture may change. The repository descriptions above reflect intended capabilities, not production-ready functionality. Open IAM is not an authentication or SSO provider.
+Open IAM is in development and its first release is pending. Its repository includes a PostgreSQL persistence
+adapter and a runnable reference application with a Keycloak provisioning scenario. Sign-in and single sign-on
+are handled by an external identity provider.
+
+Open NET and Open PAM are at the requirements stage. The rule editor and the adapters listed above are at the
+specification stage. Interfaces and architecture may change.
 
 ## Contributing
 
