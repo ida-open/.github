@@ -17,6 +17,8 @@ An independent open-source initiative developing embeddable frameworks for ident
 
 | Repository                                                               | Focus                                                               |
 | ------------------------------------------------------------------------ | ------------------------------------------------------------------- |
+| [ida-zero-trust-reference](https://github.com/ida-open/ida-zero-trust-reference) | Reference application combining Open IAM, Open NET and Open PAM |
+| [ida-compliance](https://github.com/ida-open/ida-compliance)             | EU cybersecurity gap analysis, Zero Trust documentation and evidence tracking |
 | [open-iam](https://github.com/ida-open/open-iam)                         | Core IAM/IGA framework and Business Logic Framework (BLF)           |
 | [open-net](https://github.com/ida-open/open-net)                         | Network access governance framework                                 |
 | [open-pam](https://github.com/ida-open/open-pam)                         | Privileged access governance framework                              |
@@ -31,8 +33,6 @@ An independent open-source initiative developing embeddable frameworks for ident
 | [open-net-ovs](https://github.com/ida-open/open-net-ovs)                 | Open vSwitch network target adapter for Open NET                    |
 | [open-net-nftables](https://github.com/ida-open/open-net-nftables)       | nftables firewall target adapter for Open NET                       |
 | [open-net-srlinux](https://github.com/ida-open/open-net-srlinux)         | SR Linux network target adapter for Open NET                        |
-| [ida-zero-trust-reference](https://github.com/ida-open/ida-zero-trust-reference) | Reference application combining Open IAM, Open NET and Open PAM |
-| [ida-compliance](https://github.com/ida-open/ida-compliance)             | EU cybersecurity gap analysis, Zero Trust documentation and evidence tracking |
 
 ## Project status
 
