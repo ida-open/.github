@@ -15,28 +15,50 @@ An independent open-source initiative developing embeddable frameworks for ident
 
 ## Projects
 
+### Reference and compliance
+
+| Repository                                                                       | Focus                                                                         |
+| -------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| [ida-zero-trust-reference](https://github.com/ida-open/ida-zero-trust-reference) | Reference application combining Open IAM, Open NET and Open PAM               |
+| [ida-compliance](https://github.com/ida-open/ida-compliance)                     | EU cybersecurity gap analysis, Zero Trust documentation and evidence tracking |
+
+### Frameworks
+
+| Repository                                       | Focus                                                     |
+| ------------------------------------------------ | --------------------------------------------------------- |
+| [open-iam](https://github.com/ida-open/open-iam) | Core IAM/IGA framework and Business Logic Framework (BLF) |
+| [open-net](https://github.com/ida-open/open-net) | Network access governance framework                       |
+| [open-pam](https://github.com/ida-open/open-pam) | Privileged access governance framework                    |
+
+### Tooling
+
 | Repository                                                               | Focus                                                               |
 | ------------------------------------------------------------------------ | ------------------------------------------------------------------- |
-| [ida-zero-trust-reference](https://github.com/ida-open/ida-zero-trust-reference) | Reference application combining Open IAM, Open NET and Open PAM |
-| [ida-compliance](https://github.com/ida-open/ida-compliance)             | EU cybersecurity gap analysis, Zero Trust documentation and evidence tracking |
-| [open-iam](https://github.com/ida-open/open-iam)                         | Core IAM/IGA framework and Business Logic Framework (BLF)           |
-| [open-net](https://github.com/ida-open/open-net)                         | Network access governance framework                                 |
-| [open-pam](https://github.com/ida-open/open-pam)                         | Privileged access governance framework                              |
 | [open-iam-rule-editor](https://github.com/ida-open/open-iam-rule-editor) | Web-based editor for Open IAM rule packages, processes and policies |
-| [open-iam-personio](https://github.com/ida-open/open-iam-personio)       | Personio identity source adapter                                    |
-| [open-iam-hrworks](https://github.com/ida-open/open-iam-hrworks)         | HR WORKS identity source adapter                                    |
-| [open-iam-loga](https://github.com/ida-open/open-iam-loga)               | P&I LOGA identity source adapter                                    |
-| [open-iam-frappehr](https://github.com/ida-open/open-iam-frappehr)       | Frappe HR identity source adapter                                   |
-| [open-iam-sage-hr](https://github.com/ida-open/open-iam-sage-hr)         | Sage HR identity source adapter                                     |
-| [open-iam-freeipa](https://github.com/ida-open/open-iam-freeipa)         | FreeIPA provisioning target adapter                                 |
-| [open-iam-auth0](https://github.com/ida-open/open-iam-auth0)             | Auth0 provisioning target adapter                                   |
-| [open-iam-authentik](https://github.com/ida-open/open-iam-authentik)     | Authentik provisioning target adapter                               |
-| [open-iam-zitadel](https://github.com/ida-open/open-iam-zitadel)         | Zitadel provisioning target adapter                                 |
-| [open-net-ovn](https://github.com/ida-open/open-net-ovn)                 | OVN network target adapter for Open NET                             |
-| [open-net-ovs](https://github.com/ida-open/open-net-ovs)                 | Open vSwitch network target adapter for Open NET                    |
-| [open-net-nftables](https://github.com/ida-open/open-net-nftables)       | nftables firewall target adapter for Open NET                       |
-| [open-net-srlinux](https://github.com/ida-open/open-net-srlinux)         | SR Linux network target adapter for Open NET                        |
-| [open-net-k8s](https://github.com/ida-open/open-net-k8s)                 | Kubernetes network target adapter for Open NET                      |
+
+### Open IAM adapters
+
+| Repository                                                           | Focus                         |
+| -------------------------------------------------------------------- | ----------------------------- |
+| [open-iam-personio](https://github.com/ida-open/open-iam-personio)   | Personio identity source      |
+| [open-iam-hrworks](https://github.com/ida-open/open-iam-hrworks)     | HR WORKS identity source      |
+| [open-iam-loga](https://github.com/ida-open/open-iam-loga)           | P&I LOGA identity source      |
+| [open-iam-frappehr](https://github.com/ida-open/open-iam-frappehr)   | Frappe HR identity source     |
+| [open-iam-sage-hr](https://github.com/ida-open/open-iam-sage-hr)     | Sage HR identity source       |
+| [open-iam-freeipa](https://github.com/ida-open/open-iam-freeipa)     | FreeIPA provisioning target   |
+| [open-iam-auth0](https://github.com/ida-open/open-iam-auth0)         | Auth0 provisioning target     |
+| [open-iam-authentik](https://github.com/ida-open/open-iam-authentik) | Authentik provisioning target |
+| [open-iam-zitadel](https://github.com/ida-open/open-iam-zitadel)     | Zitadel provisioning target   |
+
+### Open NET adapters
+
+| Repository                                                         | Focus                       |
+| ------------------------------------------------------------------ | --------------------------- |
+| [open-net-ovn](https://github.com/ida-open/open-net-ovn)           | OVN network target          |
+| [open-net-ovs](https://github.com/ida-open/open-net-ovs)           | Open vSwitch network target |
+| [open-net-nftables](https://github.com/ida-open/open-net-nftables) | nftables firewall target    |
+| [open-net-srlinux](https://github.com/ida-open/open-net-srlinux)   | SR Linux network target     |
+| [open-net-k8s](https://github.com/ida-open/open-net-k8s)           | Kubernetes network target   |
 
 ## Project status
 
