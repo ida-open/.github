@@ -29,10 +29,14 @@ An independent open-source initiative developing embeddable frameworks for ident
 | [open-iam-frappehr](https://github.com/ida-open/open-iam-frappehr)       | Frappe HR identity source adapter                                   |
 | [open-iam-sage-hr](https://github.com/ida-open/open-iam-sage-hr)         | Sage HR identity source adapter                                     |
 | [open-iam-freeipa](https://github.com/ida-open/open-iam-freeipa)         | FreeIPA provisioning target adapter                                 |
+| [open-iam-auth0](https://github.com/ida-open/open-iam-auth0)             | Auth0 provisioning target adapter                                   |
+| [open-iam-authentik](https://github.com/ida-open/open-iam-authentik)     | Authentik provisioning target adapter                               |
+| [open-iam-zitadel](https://github.com/ida-open/open-iam-zitadel)         | Zitadel provisioning target adapter                                 |
 | [open-net-ovn](https://github.com/ida-open/open-net-ovn)                 | OVN network target adapter for Open NET                             |
 | [open-net-ovs](https://github.com/ida-open/open-net-ovs)                 | Open vSwitch network target adapter for Open NET                    |
 | [open-net-nftables](https://github.com/ida-open/open-net-nftables)       | nftables firewall target adapter for Open NET                       |
 | [open-net-srlinux](https://github.com/ida-open/open-net-srlinux)         | SR Linux network target adapter for Open NET                        |
+| [open-net-k8s](https://github.com/ida-open/open-net-k8s)                 | Kubernetes network target adapter for Open NET                      |
 
 ## Project status
 
@@ -40,9 +44,10 @@ Open IAM is in development and its first release is pending. Its repository incl
 adapter and a runnable reference application with a Keycloak provisioning scenario. Sign-in and single sign-on
 are handled by an external identity provider.
 
-Open NET, Open PAM and the IDA Zero Trust Reference are at the requirements stage. The rule editor and the
-Open IAM adapters are at the specification stage. The Open NET target adapters have been set up; their
-requirements have not been written yet. Interfaces and architecture may change.
+Open NET, Open PAM and the IDA Zero Trust Reference are at the requirements stage. The rule editor, the
+Open IAM adapters and the SR Linux target adapter for Open NET are at the specification stage. The remaining
+Open NET target adapters have been set up; their requirements have not been written yet. Interfaces and
+architecture may change.
 
 ## Contributing
 
