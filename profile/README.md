@@ -60,16 +60,24 @@ An independent open-source initiative developing embeddable frameworks for ident
 | [open-net-srlinux](https://github.com/ida-open/open-net-srlinux)   | SR Linux network target     |
 | [open-net-k8s](https://github.com/ida-open/open-net-k8s)           | Kubernetes network target   |
 
+### Open PAM adapters
+
+| Repository                                                             | Focus                             |
+| ---------------------------------------------------------------------- | --------------------------------- |
+| [open-pam-postgresql](https://github.com/ida-open/open-pam-postgresql) | PostgreSQL privilege target       |
+| [open-pam-vault](https://github.com/ida-open/open-pam-vault)           | HashiCorp Vault credential target |
+| [open-pam-teleport](https://github.com/ida-open/open-pam-teleport)     | Teleport session target           |
+
 ## Project status
 
 Open IAM is in development and its first release is pending. Its repository includes a PostgreSQL persistence
 adapter and a runnable reference application with a Keycloak provisioning scenario. Sign-in and single sign-on
 are handled by an external identity provider.
 
-Open NET, Open PAM and the IDA Zero Trust Reference are at the requirements stage. The rule editor, the
-Open IAM adapters and the SR Linux target adapter for Open NET are at the specification stage. The remaining
-Open NET target adapters have been set up; their requirements have not been written yet. Interfaces and
-architecture may change.
+Open NET, Open PAM, the Open PAM adapters and the IDA Zero Trust Reference are at the requirements stage.
+The rule editor, the Open IAM adapters and the SR Linux target adapter for Open NET are at the specification
+stage. The remaining Open NET target adapters have been set up; their requirements have not been written yet.
+Interfaces and architecture may change.
 
 ## Contributing
 
