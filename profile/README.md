@@ -49,6 +49,7 @@ An independent open-source initiative developing embeddable frameworks for ident
 | [open-iam-auth0](https://github.com/ida-open/open-iam-auth0)         | Auth0 provisioning target     |
 | [open-iam-authentik](https://github.com/ida-open/open-iam-authentik) | Authentik provisioning target |
 | [open-iam-zitadel](https://github.com/ida-open/open-iam-zitadel)     | Zitadel provisioning target   |
+| [open-iam-home-assistant](https://github.com/ida-open/open-iam-home-assistant) | Home Assistant provisioning target for user accounts and group memberships |
 
 ### Open NET adapters
 
@@ -74,9 +75,9 @@ Open IAM is in development and its first release is pending. Its repository incl
 adapter and a runnable reference application with a Keycloak provisioning scenario. Sign-in and single sign-on
 are handled by an external identity provider.
 
-Open NET, Open PAM, the Open PAM adapters and the IDA Zero Trust Reference are at the requirements stage.
-The rule editor, the Open IAM adapters and the SR Linux target adapter for Open NET are at the specification
-stage. The remaining Open NET target adapters have been set up; their requirements have not been written yet.
+Open NET, Open PAM, their listed target adapters and the IDA Zero Trust Reference have draft requirements.
+The Open IAM adapters for Auth0, Authentik, Zitadel and Home Assistant also have draft requirements.
+The rule editor, the five HR source adapters and the FreeIPA target adapter have technical specifications.
 Interfaces and architecture may change.
 
 ## Contributing
