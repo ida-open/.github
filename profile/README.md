@@ -50,7 +50,7 @@ An independent open-source initiative developing embeddable frameworks for ident
 | [open-iam-authentik](https://github.com/ida-open/open-iam-authentik) | Authentik provisioning target |
 | [open-iam-zitadel](https://github.com/ida-open/open-iam-zitadel)     | Zitadel provisioning target   |
 | [open-iam-home-assistant](https://github.com/ida-open/open-iam-home-assistant) | Home Assistant provisioning target for user accounts and group memberships |
-| [open-iam-janssen](https://github.com/ida-open/open-iam-janssen) | Janssen Server provisioning target for users and groups via SCIM 2.0 |
+| [open-iam-janssen](https://github.com/ida-open/open-iam-janssen) | Janssen Server provisioning target for SCIM extension attributes, ownership markers and Janssen-specific update behavior |
 
 ### Open NET adapters
 
