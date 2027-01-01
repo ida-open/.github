@@ -2,12 +2,12 @@
 
 # IDA — Identity Driven Architecture
 
-An independent open-source initiative developing embeddable frameworks for identity management, identity governance, network access governance, privileged access governance, declarative business logic and automated provisioning.
+An independent open-source initiative developing embeddable frameworks for identity management, identity governance, network access governance, privileged access governance, policy enforcement, declarative business logic and automated provisioning.
 
 ## Our approach
 
 - Modular, extensible architecture with clear boundaries.
-- Designed as part of a zero-trust architecture: least privilege, explicit authorization and time-limited privileged access. Enforcement remains with the connected target systems.
+- Designed as part of a zero-trust architecture: least privilege, explicit authorization and time-limited privileged access. Enforcement remains with the connected target systems; for applications and APIs, Open PEP is designed as the enforcement point.
 - Declarative business logic and typed domain models.
 - Integration through ports and adapters.
 - Embeddable JVM libraries without a mandatory server runtime.
@@ -29,6 +29,7 @@ An independent open-source initiative developing embeddable frameworks for ident
 | [open-iam](https://github.com/ida-open/open-iam) | Core IAM/IGA framework and Business Logic Framework (BLF) |
 | [open-net](https://github.com/ida-open/open-net) | Network access governance framework                       |
 | [open-pam](https://github.com/ida-open/open-pam) | Privileged access governance framework                    |
+| [open-pep](https://github.com/ida-open/open-pep) | Policy enforcement framework for applications and APIs    |
 
 ### Tooling
 
@@ -72,11 +73,14 @@ An independent open-source initiative developing embeddable frameworks for ident
 
 ## Project status
 
-Open IAM is in development and its first release is pending. Its repository includes a PostgreSQL persistence
+Open IAM is in development and has no release yet. Its repository includes a PostgreSQL persistence
 adapter and a runnable reference application with a Keycloak provisioning scenario. Sign-in and single sign-on
 are handled by an external identity provider.
 
-Open NET, Open PAM, their listed target adapters and the IDA Zero Trust Reference have draft requirements.
+Open PEP is in early development and has no usable function yet. Its requirements specification has been accepted.
+
+Open NET and Open PAM have draft requirements, architecture views and partial technical specifications. Their listed
+target adapters and the IDA Zero Trust Reference have draft requirements.
 The Open IAM adapters for Auth0, Authentik, Zitadel, Home Assistant and Janssen Server also have draft requirements.
 The rule editor, the five HR source adapters and the FreeIPA target adapter have technical specifications.
 Interfaces and architecture may change.
